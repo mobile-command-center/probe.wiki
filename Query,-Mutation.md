@@ -2,7 +2,10 @@ read
 ```
 query {
   readConsultation(first:2, after: "b2c5a46f-73fd-434d-8a08-a47f1b8a3016") {
-    CONST_ID
+    edges {
+      CONST_ID
+    }
+    totalCount
   }
 }
 ```
