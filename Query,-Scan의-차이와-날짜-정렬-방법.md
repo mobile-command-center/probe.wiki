@@ -1,0 +1,1 @@
+https://blog.bglee.me/posts/2018/dynamodb-query-order/
